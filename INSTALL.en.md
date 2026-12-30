@@ -2,7 +2,7 @@
 
 [简体中文](INSTALL.md) · [Overview](README.en.md)
 
-[GitHub releases](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases) · [CNB releases](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases)
+[GitHub releases](https://github.com/LEEziming2953/GES2953-COCKPIT/releases) · [CNB releases](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases)
 
 1. Use 64-bit Windows with Microsoft Edge WebView2 and .NET Framework 4.8. Select the latest Windows Stable release and download its Setup-x64.exe attachment.
 2. To verify a manual download, compare the SHA-256 reported by PowerShell Get-FileHash with the release notes. Save your work, then run setup directly.
@@ -34,9 +34,11 @@ An independent, unofficial fan project by GES2953. Not affiliated with or endors
 
 Online releases turn on usage statistics and error and crash reports once for new and upgrading users. Change either in Global settings → Privacy. An option you turn off stays off across updates. The launcher sends only the data you select to third-party PostHog Cloud servers in the US (us.i.posthog.com) for the GES2953 team.
 
-- Usage statistics help us improve features. They include runtime, feature and component usage, display type and update results.
+- Usage statistics include runtime, time on pages, feature and component use, loadout action requests, display type, pairing results, voice pack playback starts, update results and data reused. Other voice packs are grouped together. Custom names, search terms and pairing codes are excluded.
 - Error and crash reports help us investigate faults. They include the module, event type, error code and count. Unexpected exits and panic signals are counted separately. No raw logs or stacks are sent.
 
 Each option uses its own random ID and includes the app version, environment and reporting time. Each session, usage totals are sent after 15 minutes and then every 24 hours. The launcher checks for pending error reports every 15 minutes and sends only nonempty batches. It also tries on exit or shutdown without waiting for the network. Pending totals stay in memory and failed batches are discarded. You can preview or clear both queues. Enabled options resume counting after clearing. The last attempt time and result are stored locally until that option is turned off. PostHog sees the connection IP. The project is set to discard it before storing events. Switching an option off immediately stops reporting and clears its queue and ID. Data already delivered cannot be recalled. Open “How data is sent” on the same page for details and examples.
 
-For support or privacy inquiries, request contact at https://github.com/liq60072-cmd/GES2953-COCKPIT/issues. Do not post personal data, device IDs, pairing codes, passphrases or logs.
+Manual feedback in Diagnostics works independently of both switches. Only selecting “Submit feedback” sends your message, app version and one-time random IDs to PostHog in the US. Please omit personal information. Offline builds support copying only.
+
+For support or privacy inquiries, request contact at https://github.com/LEEziming2953/GES2953-COCKPIT/issues. Do not post personal data, device IDs, pairing codes, passphrases or logs.

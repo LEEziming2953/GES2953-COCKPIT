@@ -4,23 +4,23 @@
 
 《星际公民》Windows x64 座舱仪表盘。把飞船仪表放到第二块屏幕、手机或平板上，也可以离线试排布局。
 
-**稳定版 6.1.1**　[国内下载 · CNB](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases) · [GitHub 下载安装包](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/download/windows-stable-v6.1.1/GES2953-COCKPIT-6.1.1-Setup-x64.exe) · [本版日志与校验值](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v6.1.1)
+**稳定版 6.2.0**　[国内下载 · CNB](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases) · [GitHub 下载安装包](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/download/windows-stable-v6.2.0/GES2953-COCKPIT-6.2.0-Setup-x64.exe) · [本版日志与校验值](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v6.2.0)
 
 已安装的用户可在启动器或仪表盘打开「在线更新」，保存编辑后选择「立即更新并重启」。
 
-## 6.1.1 更新要点
+## 6.2.0 更新要点
 
-- 飞行仪表、护盾等 91 个电脑组件均可单独覆盖在游戏上方。右击组件打开「游戏覆盖设置」。默认关闭，开启后默认鼠标穿透、不透明度 90%。按 Ctrl+Alt+F5 显示或隐藏。旧仪表板仍只覆盖燃料、降落辅助和火力分析，关闭再开启整板覆盖即可扩展到全部组件。
-- 组件库按九类整理，可用「油量」「航向」等常用名称搜索。选中已放置的组件可直接定位。固定选择窗会给画布留出空间，组件的外观和告警可以分别设置。
-- 配船工作台将挂点和已装装备放在一起，顶部集中显示性能读数和冷却警告。快速换装表对齐 DPS 小数点、变化箭头、单价和安装按钮，可单独更换一个挂点或同步换装。
-- 星图可查看下一站、目标偏离和跨星系跳点。往返同一地点时可指定第几次停靠，星图选择不会登记到站或装卸。修复换座后航段中断、副屏量子导航读数缺失和部分航段预计到达时间不显示的问题。
-- 本站作业与航次明细可切换查看。点击货名直接定位对应记录，多项停靠可按站展开。精炼工单转为货单后，切到提货站即可登记装货，工单到期仍需手动核实产量。
-- 采矿抗性档位改为双列。已有精炼工单时先显示列表，返回时保留录入草稿和筛选。任务页优先展示接取信息和可能奖励，蓝图页优先展示材料和来源。
-- 站点商店补充 298 个中文显示名，支持按七类商店筛选。买入、卖出和租赁可分别按价格排序。开启「本站优先」可将作业助手中手选站点的商店置顶。历史价格仅供参考，库存仍需在游戏内确认。
-- N4 和 N4 Pro 保留原有十个自动场景，可手动翻到任务追踪、本站作业、站点商店、破岩试算、货舱作业和舰长日志。使用厂商插件的玩家请重新导入随附的 0.1.3 版妙联宝插件。USB 直连无需导入。
-- 启动器、Windows 任务栏、窗口和系统托盘统一使用扁平星环标志，最小化后更容易辨认。
+- AI 语音支持 DeepSeek 和阿里云百炼，可改说话键或启用自由麦。录音和授权资料发往所选平台，可能计费。原始 Game.log 需单独授权，可能含人名、聊天和路径。
+- 艾希新增录音和 14 首地点演奏曲，紧急告警优先。
+- 站点商店可手动更新整库，重启生效。UEX 单独更新。新版 LIVE 可继承配船方案，失效挂点提示重选。
+- 舰长日志新增日、周、月、年报，死亡回放可看最后最多 45 秒的仪表、体征和战损。
+- 新增 10 套仪表组合，恢复 19 个原版仪表，支持按场景局部或整板切换。
+- 三大星系新增抵达字形。新配置默认开启游戏内地名和死亡大字，保留已有设置。修复告警误用大字。
+- 14 款妙联宝新增作业页，M3 直连支持融合背景。厂商模式需重新导入插件。
+- Ctrl+K 可直达更多页面，作业助手集中显示八个入口，新增独立反馈页。
+- 副屏按需加载，资源库支持检查和清理缓存。6.1.1 升级仍需下载整包，此后可按更新索引复用本机文件。
 
-**历次稳定版日志**　[6.1.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v6.1.1) · [6.1.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v6.1.0) · [6.0.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v6.0.2) · [6.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v6.0.1) · [6.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v6.0.0) · [5.0.8](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.8) · [5.0.7](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.7) · [5.0.6](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.6) · [5.0.5](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.5) · [5.0.4](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.4) · [5.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.1) · [5.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.0) · [3.1.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1) · [3.1.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.0) · [3.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.0.0) · [2.2.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.2.0) · [2.0.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.2) · [2.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.1) · [2.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.0) · [1.8.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.8.0) · [1.7.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.7.1) · [1.6.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.6.0) · [1.4.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.2) · [1.4.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.1) · [1.4.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.0) · [1.3.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.3.0)
+**历次稳定版日志**　[6.2.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v6.2.0) · [6.1.1](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v6.1.1) · [6.1.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v6.1.0) · [6.0.2](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v6.0.2) · [6.0.1](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v6.0.1) · [6.0.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v6.0.0) · [5.0.8](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.8) · [5.0.7](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.7) · [5.0.6](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.6) · [5.0.5](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.5) · [5.0.4](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.4) · [5.0.1](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.1) · [5.0.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.0) · [3.1.1](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1) · [3.1.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.0) · [3.0.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v3.0.0) · [2.2.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v2.2.0) · [2.0.2](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.2) · [2.0.1](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.1) · [2.0.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.0) · [1.8.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v1.8.0) · [1.7.1](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v1.7.1) · [1.6.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v1.6.0) · [1.4.2](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.2) · [1.4.1](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.1) · [1.4.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.0) · [1.3.0](https://github.com/LEEziming2953/GES2953-COCKPIT/releases/tag/windows-stable-v1.3.0)
 
 ## 快速上手
 
@@ -29,7 +29,7 @@
 - **移动副屏**　用手机或平板扫码，在浏览器打开，无需安装应用。在电脑上确认只读或完整船控，之后可调整或撤销授权。
 - **语音与外设**　可选艾希的卡通、经典声线或自定义语音，支持妙联宝 MiraBox 和 Elgato Stream Deck 配套插件。
 
-本仓库仅分发软件和签名更新清单。请勿在公开页面提交口令、日志或个人配置。
+请下载以 Setup-x64.exe 结尾的安装包。平台自动生成的「Source code」压缩包只包含本发行仓库的说明和更新清单，不含客户端源码。请勿在公开页面提交口令、日志或个人配置。
 
 本项目是银河探索协会制作的非官方免费工具，与 Cloud Imperium Games 或 Roberts Space Industries 无隶属关系。仅限非商业使用。许可及第三方声明随安装包提供。遥测用于仪表显示，开启副屏后可发送到配对设备。设置保存在本机，卸载时可选择清除。游戏连接需要本地遥测服务，模拟数据仅供预览。
 
@@ -37,9 +37,11 @@
 
 正式联网版对新装和旧版升级用户分别默认开启一次使用统计和错误与崩溃报告。可在「全局设置 → 隐私与统计」分别开关，关闭任一项后，后续升级不会自动重新开启该项。开启后，启动器将所选数据发送到第三方 PostHog Cloud 美国服务器（us.i.posthog.com），供 GES2953 团队分析。
 
-- 使用统计帮助改进常用功能，包括运行时长、功能和组件使用情况、显示端类型及更新结果。
+- 使用统计包含运行与页面停留时长、功能和组件使用情况、配装操作请求、显示端类型、配对结果、语音包起播次数、更新结果与复用量。其他语音包合并计数，不发送自定义名称、搜索词或配对码。
 - 错误与崩溃报告帮助定位故障，包括模块、事件类型、错误码和次数。上次未正常退出和程序异常标记分开计数，不含日志原文或堆栈。
 
 每项使用独立随机 ID，附软件版本、运行环境和统计时间。每次启动后，使用统计在开启 15 分钟后首次发送，此后每 24 小时一次。错误报告每 15 分钟检查一次，有数据才发送。正常退出或关机时也会尝试发送，不等待网络。待发数据只在内存中汇总，发送失败即丢弃。可预览或一键清除全部待发数据，清除后已开启的项目重新累计。最近一次尝试的时间和结果保存在本机，关闭对应开关时清除。接收方可见连接 IP，项目设置为不将 IP 存入事件。关闭后立即停止该项上报，清除待发数据和 ID，已送达的数据无法撤回。可在同一页展开「数据如何发送」查看流程和示例。
 
-支持和隐私联络入口为 https://github.com/liq60072-cmd/GES2953-COCKPIT/issues 。公开留言仅请求联系，勿提交个人资料、设备序列号、配对码、游戏口令或日志。
+诊断页的手动反馈独立于以上两个开关。只有点击“提交反馈”才将填写的文字、版本号和一次性随机标识发往 PostHog 美国服务器。请勿填写个人信息。离线版只支持复制。
+
+支持和隐私联络入口为 https://github.com/LEEziming2953/GES2953-COCKPIT/issues 。公开留言仅请求联系，勿提交个人资料、设备序列号、配对码、游戏口令或日志。
